@@ -1,0 +1,2 @@
+-- Optional explicit SQL schema sketch for reference (JPA auto-creates tables by default).
+-- Keep for UML-to-implementation mapping requirements.
